@@ -1,5 +1,5 @@
 {
- "verified": "2026-12-01",
+ "verified": "2026-12-08",
  "note": "Every figure copied from the cited official page on the verified date. 'unknown' = not published on the official page. Never invent figures.",
  "tools": [
   {
@@ -23,14 +23,14 @@
      "priceUsdMonthly": 0,
      "usage": "Limited agent and chat requests",
      "source": "https://cursor.com/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Plus",
      "priceUsdMonthly": 8,
      "usage": "Basic shared pool; Grok models only",
      "source": "https://cursor.com/pricing",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "annualNote": "$80/yr billed annually",
      "annualUsdMonthly": 6.67
     },
@@ -39,7 +39,7 @@
      "priceUsdMonthly": 30,
      "usage": "4x Plus; third-party models at API list price; cloud agents",
      "source": "https://cursor.com/pricing",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "annualNote": "$300/yr billed annually",
      "annualUsdMonthly": 25.0
     },
@@ -48,7 +48,7 @@
      "priceUsdMonthly": 100,
      "usage": "15x Plus; priority access at peak",
      "source": "https://cursor.com/pricing",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "annualNote": "$1,000/yr billed annually",
      "annualUsdMonthly": 83.33
     },
@@ -57,7 +57,7 @@
      "priceUsdMonthly": 200,
      "usage": "50x Plus",
      "source": "https://cursor.com/pricing",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "annualNote": "$2,000/yr billed annually",
      "annualUsdMonthly": 166.67
     },
@@ -66,7 +66,7 @@
      "priceUsdMonthly": 20,
      "usage": "Legacy plan: not sold to new customers; existing subscribers keep it. Two monthly pools (Cursor models + other models at API price). Comparable new plan: Premium",
      "source": "https://cursor.com/help/account-and-billing/pricing",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "conflict": true,
      "legacy": true
     },
@@ -75,7 +75,7 @@
      "priceUsdMonthly": 60,
      "usage": "Legacy plan: not sold to new customers; comparable new plan: Super",
      "source": "https://cursor.com/help/account-and-billing/pricing",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "legacy": true,
      "conflict": true
     }
@@ -86,14 +86,14 @@
      "priceUsdMonthly": 30,
      "usage": "$30, $100 or $200 per seat/mo; each seat gets the matching individual pool; third-party models at API price plus $0.25 per million tokens",
      "source": "https://cursor.com/help/account-and-billing/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Teams Standard (legacy)",
      "priceUsdMonthly": 40,
      "usage": "Legacy, per user; not sold to new customers",
      "source": "https://cursor.com/help/account-and-billing/pricing",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "legacy": true
     },
     {
@@ -101,7 +101,7 @@
      "priceUsdMonthly": "custom",
      "usage": "Pooled usage, SCIM, audit logs, invoice billing; contact sales",
      "source": "https://cursor.com/help/account-and-billing/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "core": true
@@ -127,7 +127,7 @@
      "priceUsdMonthly": 0,
      "usage": "No Claude Code; limited usage every 5 hours and every week",
      "source": "https://claude.com/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Pro",
@@ -135,7 +135,7 @@
      "annualUsdMonthly": 17,
      "usage": "1x Pro usage every 5 hours and every week; Claude Code included; Fable paid with usage credits",
      "source": "https://claude.com/pricing",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "annualNote": "$17/mo billed annually ($200 billed up front)"
     },
     {
@@ -143,14 +143,14 @@
      "priceUsdMonthly": 100,
      "usage": "5x Pro usage every 5 hours and every week; Fable included up to half the weekly limit; $100/mo API credits; early access and priority access; monthly billing only",
      "source": "https://claude.com/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Ultra",
      "priceUsdMonthly": 200,
      "usage": "No 5-hour limit for verified accounts only; 10x Pro usage every week; $200/mo API credits; everything in Max otherwise; monthly billing only",
      "source": "https://claude.com/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "teamPlans": [
@@ -159,7 +159,7 @@
      "priceUsdMonthly": 25,
      "usage": "More usage than Pro; $20/seat/mo billed annually; 2 to 150 seats",
      "source": "https://anthropic.com/pricing",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "annualUsdMonthly": 20
     },
     {
@@ -167,7 +167,7 @@
      "priceUsdMonthly": 125,
      "usage": "5x Standard seat usage; $100/seat/mo billed annually",
      "source": "https://anthropic.com/pricing",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "annualUsdMonthly": 100
     },
     {
@@ -175,7 +175,7 @@
      "priceUsdMonthly": 20,
      "usage": "$20/seat/mo plus usage billed at API rates; annual only",
      "source": "https://claude.com/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "core": true,
@@ -210,42 +210,42 @@
      "priceUsdMonthly": 0,
      "usage": "Limited Codex",
      "source": "https://chatgpt.com/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Go",
      "priceUsdMonthly": 8,
      "usage": "Limited Codex; may include ads",
      "source": "https://learn.chatgpt.com/docs/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Plus",
      "priceUsdMonthly": 20,
      "usage": "Expanded Codex; 5-hour message estimates by model",
      "source": "https://learn.chatgpt.com/docs/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Pro 100",
      "priceUsdMonthly": 100,
      "usage": "No 5-hour limit currently; twice the previous Work and Codex allowance; exact size unknown",
      "source": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Pro 200",
      "priceUsdMonthly": 200,
      "usage": "More than Pro 100; all Pro 200 subs share one allowance (announced cut canceled)",
      "source": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Pro 500",
      "priceUsdMonthly": 500,
      "usage": "Highest allowance; twice the previous Work and Codex allowance; Ultrafast mode",
      "source": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "core": true
@@ -269,28 +269,28 @@
      "priceUsdMonthly": 0,
      "usage": "2,000 completions/month + limited chat and agent usage (AI credit allowance)",
      "source": "https://github.com/features/copilot/plans",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Pro",
      "priceUsdMonthly": 10,
      "usage": "$15/mo of AI credits ($10 base + $5 flex); unlimited completions",
      "source": "https://github.com/features/copilot/plans",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Pro+",
      "priceUsdMonthly": 39,
      "usage": "$70/mo of AI credits ($39 base + $31 flex)",
      "source": "https://github.com/features/copilot/plans",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Max",
      "priceUsdMonthly": 100,
-     "usage": "$200/mo total AI credits ($100 base; flex amount not shown)",
+     "usage": "$200/mo total AI credits ($100 base + $100 flex)",
      "source": "https://github.com/features/copilot/plans",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "teamPlans": [
@@ -299,14 +299,14 @@
      "priceUsdMonthly": 19,
      "usage": "Per granted seat; 1,900 AI credits per user per month, pooled",
      "source": "https://docs.github.com/en/copilot/get-started/plans",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Enterprise",
      "priceUsdMonthly": 39,
      "usage": "Per granted seat; 3,900 AI credits per user per month, pooled",
      "source": "https://docs.github.com/en/copilot/get-started/plans",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "core": true
@@ -331,21 +331,21 @@
      "priceUsdMonthly": 0,
      "usage": "Light agent quota, limited models, unlimited Tab",
      "source": "https://devin.ai/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Pro",
      "priceUsdMonthly": 20,
      "usage": "Increased quotas, all frontier models; exact quota unknown",
      "source": "https://devin.ai/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Max",
      "priceUsdMonthly": 200,
      "usage": "Significantly higher quotas; exact quota unknown",
      "source": "https://devin.ai/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "core": true,
@@ -355,7 +355,7 @@
      "priceUsdMonthly": 80,
      "usage": "Up to 100 users; Devin Bots, SAML/OIDC SSO, cost controls, centralized billing; pricing page lists $80 per month and does not say per seat",
      "source": "https://devin.ai/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ]
   },
@@ -374,28 +374,28 @@
      "priceUsdMonthly": 4.99,
      "usage": "Limited Jules tasks and Antigravity agent requests",
      "source": "https://one.google.com/about/ai-premium/",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Google AI Pro",
      "priceUsdMonthly": 19.99,
      "usage": "Expanded Jules and Antigravity limits; $10/mo Google Cloud credits",
      "source": "https://one.google.com/about/ai-premium/",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Google AI Ultra 5x",
      "priceUsdMonthly": 99.99,
      "usage": "5x Pro plan; higher Jules and Antigravity limits; $40/mo Cloud credits",
      "source": "https://one.google.com/about/ai-premium/",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Google AI Ultra 20x",
      "priceUsdMonthly": 199.99,
      "usage": "20x Pro plan; highest Jules and Antigravity limits; $100/mo Cloud credits",
      "source": "https://one.google.com/about/ai-premium/",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "teamPlans": [
@@ -404,7 +404,7 @@
      "priceUsdMonthly": 22.8,
      "usage": "Legacy: closed to new purchases since 2026-10-09; existing subscriptions supported; official page no longer lists prices. Last published $19/user/mo with annual commitment",
      "source": "https://codeassist.google/products/business",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "annualUsdMonthly": 19
     },
     {
@@ -412,7 +412,7 @@
      "priceUsdMonthly": 54,
      "usage": "Legacy: closed to new purchases since 2026-10-09; existing subscriptions supported; official page no longer lists prices. Last published $45/user/mo with annual commitment",
      "source": "https://codeassist.google/products/business",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "annualUsdMonthly": 45
     }
    ],
@@ -438,35 +438,35 @@
      "priceUsdMonthly": 0,
      "usage": "50 credits; open-weight models and Claude Sonnet 4.5 with rate limits",
      "source": "https://kiro.dev/pricing/",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Pro",
      "priceUsdMonthly": 20,
      "usage": "1,000 credits; premium models; add-on $0.04/credit",
      "source": "https://kiro.dev/pricing/",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Pro+",
      "priceUsdMonthly": 40,
      "usage": "2,000 credits",
      "source": "https://kiro.dev/pricing/",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Pro Max",
      "priceUsdMonthly": 100,
      "usage": "5,000 credits",
      "source": "https://kiro.dev/pricing/",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Power",
      "priceUsdMonthly": 200,
      "usage": "10,000 credits",
      "source": "https://kiro.dev/pricing/",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "sources": [
@@ -490,14 +490,14 @@
      "priceUsdMonthly": 0,
      "usage": "Unlimited use with your own API keys or external agents (Claude Agent, Codex CLI)",
      "source": "https://zed.dev/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Pro",
      "priceUsdMonthly": 10,
      "usage": "Unlimited edit predictions; $5 of tokens included; then API list price +10%",
      "source": "https://zed.dev/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "teamPlans": [
@@ -506,7 +506,7 @@
      "priceUsdMonthly": 30,
      "usage": "Per seat; org AI policies; no bundled LLM credits",
      "source": "https://zed.dev/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "sources": [
@@ -529,14 +529,14 @@
      "priceUsdMonthly": 10,
      "usage": "Open-source and low-cost models; per-model 5-hour request estimates and monthly caps",
      "source": "https://opencode.ai/go",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Go Plus",
      "priceUsdMonthly": 40,
      "usage": "Higher 5-hour and monthly limits than Go",
      "source": "https://opencode.ai/go",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "sources": [
@@ -559,14 +559,14 @@
      "priceUsdMonthly": 0,
      "usage": "Pay-as-you-go orbs or your own runners; bring your own keys/subscriptions",
      "source": "https://ampcode.com/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Individual",
      "priceUsdMonthly": 20,
      "usage": "45,000 orb minutes; bring your own keys/subscriptions",
      "source": "https://ampcode.com/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "teamPlans": [
@@ -575,7 +575,7 @@
      "priceUsdMonthly": 0,
      "usage": "No extra charge; members on their own tiers; pooled credits",
      "source": "https://ampcode.com/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "sources": [
@@ -590,7 +590,7 @@
    "type": "extension",
    "editor": "VS Code extension, CLI (JetBrains on Enterprise)",
    "pricingUrl": "https://cline.bot/pricing",
-   "limitModel": "No subscription: the open-source extension is free and you pay model providers directly (BYOK) or buy inference credits at cost.",
+   "limitModel": "The open-source extension is free and you pay model providers directly (BYOK) or buy inference credits at provider rates; ClinePass ($9.99/mo) adds included open-weight models; Enterprise is custom priced.",
    "limitSource": "https://cline.bot/pricing",
    "plans": [
     {
@@ -598,11 +598,73 @@
      "priceUsdMonthly": 0,
      "usage": "Free; pay only for model inference (your keys or Cline credits at cost)",
      "source": "https://cline.bot/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
+    },
+    {
+     "name": "ClinePass",
+     "priceUsdMonthly": 9.99,
+     "usage": "Included open-weight models (Z.ai, Moonshot AI, DeepSeek, MiniMax, MiMo, Qwen) in Cline; quotas described as 2-5x standard API rate limits; no separate provider keys; processing fees may apply",
+     "source": "https://cline.bot/cline-pass",
+     "verified": "2026-12-08"
     }
    ],
    "sources": [
-    "https://cline.bot/pricing"
+    "https://cline.bot/pricing",
+    "https://cline.bot/cline-pass"
+   ],
+   "core": false
+  },
+  {
+   "id": "kilo",
+   "name": "Kilo Code",
+   "vendor": "Kilo Code, Inc.",
+   "type": "extension",
+   "editor": "VS Code, JetBrains, CLI, Kilo Desktop",
+   "pricingUrl": "https://kilo.ai/pricing",
+   "limitModel": "The platform is free for individuals and you pay for AI separately: free or local models, your own provider keys (BYOK), Kilo Gateway credits at provider rates with no markup, or Kilo Pass, a monthly credit subscription with bonus credits. Credit purchases carry a 5% processing fee. Cloud agents and code review are billed by the hour.",
+   "limitSource": "https://kilo.ai/pricing",
+   "plans": [
+    {
+     "name": "Free & Open Source",
+     "priceUsdMonthly": 0,
+     "usage": "Free; open-source VS Code, JetBrains and CLI extensions; AI usage billed separately (free models, your own keys, local models or Gateway credits)",
+     "source": "https://kilo.ai/pricing",
+     "verified": "2026-12-08"
+    },
+    {
+     "name": "Kilo Pass Starter",
+     "priceUsdMonthly": 19,
+     "usage": "Subscription converts 1:1 into credits; up to $26.60/mo in credits with bonus; no rate limits on paid models",
+     "source": "https://kilo.ai/pricing/kilo-pass",
+     "verified": "2026-12-08"
+    },
+    {
+     "name": "Kilo Pass Pro",
+     "priceUsdMonthly": 49,
+     "usage": "Up to $68.60/mo in credits with bonus; no rate limits on paid models",
+     "source": "https://kilo.ai/pricing/kilo-pass",
+     "verified": "2026-12-08"
+    },
+    {
+     "name": "Kilo Pass Expert",
+     "priceUsdMonthly": 199,
+     "usage": "Up to $278.60/mo in credits with bonus; no rate limits on paid models",
+     "source": "https://kilo.ai/pricing/kilo-pass",
+     "verified": "2026-12-08"
+    }
+   ],
+   "teamPlans": [
+    {
+     "name": "Teams",
+     "priceUsdMonthly": 15,
+     "usage": "Per user; usage analytics, shared custom agents, centralized billing, shared BYOK, priority support; 14-day Enterprise trial; Enterprise is custom priced",
+     "source": "https://kilo.ai/pricing",
+     "verified": "2026-12-08"
+    }
+   ],
+   "sources": [
+    "https://kilo.ai/pricing",
+    "https://kilo.ai/pricing/kilo-pass"
    ],
    "core": false
   },
@@ -619,16 +681,17 @@
     {
      "name": "Starter",
      "priceUsdMonthly": 0,
-     "usage": "Daily Agent credits up to a monthly cap; Lite build only; 1 published app",
+     "usage": "Legacy: no longer available to new builders as of November 2026; existing Starter users keep it. Eligible new users can try a 3-day free trial of Replit Core. Lite build only; 1 published app",
      "source": "https://docs.replit.com/billing/plans",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08",
+     "legacy": true
     },
     {
      "name": "Core",
      "priceUsdMonthly": 20,
      "usage": "$20 toward more powerful models; up to 30 hours of chat on Free Mode; $18/mo billed annually",
      "source": "https://replit.com/pricing",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "annualUsdMonthly": 18
     },
     {
@@ -636,7 +699,7 @@
      "priceUsdMonthly": 100,
      "usage": "$100 toward most powerful models; up to 15 collaborators; $90/mo billed annually",
      "source": "https://replit.com/pricing",
-     "verified": "2026-12-01",
+     "verified": "2026-12-08",
      "annualUsdMonthly": 90
     }
    ],
@@ -661,14 +724,14 @@
      "priceUsdMonthly": 0,
      "usage": "300K tokens/day, 1M tokens/month",
      "source": "https://bolt.new/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     },
     {
      "name": "Pro",
      "priceUsdMonthly": 25,
      "usage": "Starts at 10M tokens/month; no daily limit; unused tokens roll over",
      "source": "https://bolt.new/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "teamPlans": [
@@ -677,7 +740,7 @@
      "priceUsdMonthly": 30,
      "usage": "Per member; each member gets their own token allotment",
      "source": "https://bolt.new/pricing",
-     "verified": "2026-12-01"
+     "verified": "2026-12-08"
     }
    ],
    "sources": [
@@ -786,6 +849,26 @@
    "date": "2026-11-24",
    "tool": "codex",
    "text": "OpenAI's help page now says that starting in December, Plus, Pro, and Business plans' usage allowance will be shared across ChatGPT and Codex, measured in tokens. Instant chat will not draw from that allowance. OpenAI has not published a start date or the allowance size. Verified 2026-11-24 at https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits."
+  },
+  {
+   "date": "2026-12-07",
+   "tool": "kilo",
+   "text": "Added Kilo Code (the Kilo Pass credit subscription) as our 14th tool. Kilo's extensions are free and open source with AI billed separately. Kilo Pass is $19, $49 or $199 per month (up to $26.60, $68.60 or $278.60 in monthly credits with bonus) and Teams is $15 per user per month. Verified 2026-12-07 at https://kilo.ai/pricing and https://kilo.ai/pricing/kilo-pass."
+  },
+  {
+   "date": "2026-12-07",
+   "tool": "cline",
+   "text": "Cline's site now lists ClinePass at $9.99 per month: included open-weight models (Z.ai, Moonshot AI, DeepSeek, MiniMax, MiMo, Qwen) in Cline, with quotas it describes as 2-5x standard API rate limits and a note that processing fees may apply. The open-source extension stays free and Enterprise is custom priced. Verified 2026-12-07 at https://cline.bot/cline-pass."
+  },
+  {
+   "date": "2026-12-08",
+   "tool": "replit",
+   "text": "Replit's billing docs say that, as of November 2026, the Starter plan is no longer available to new builders. Existing Starter users keep the plan at $0. Eligible new users can try a 3-day free trial of Replit Core. Verified 2026-12-08 at https://docs.replit.com/billing/plans."
+  },
+  {
+   "date": "2026-12-08",
+   "tool": "copilot",
+   "text": "GitHub's Copilot plans page and docs now show the Max flex allotment: $100 per month on top of the $100 base, for $200/mo total AI credits. The subscription price is unchanged at $100/mo. Verified 2026-12-08 at https://github.com/features/copilot/plans and https://docs.github.com/en/copilot/get-started/plans."
   }
  ],
  "watch": [
@@ -794,6 +877,7 @@
   "https://bolt.new/pricing",
   "https://chatgpt.com/codex/pricing/",
   "https://claude.com/pricing",
+  "https://cline.bot/cline-pass",
   "https://cline.bot/pricing",
   "https://codeassist.google/",
   "https://cursor.com/docs/models-and-pricing",
@@ -803,6 +887,8 @@
   "https://docs.github.com/en/copilot/get-started/plans",
   "https://github.com/features/copilot/plans",
   "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
+  "https://kilo.ai/pricing",
+  "https://kilo.ai/pricing/kilo-pass",
   "https://kiro.dev/pricing/",
   "https://learn.chatgpt.com/docs/pricing",
   "https://one.google.com/about/ai-premium/",
